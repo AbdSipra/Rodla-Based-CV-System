@@ -65,3 +65,13 @@ PubLayNet is a large-scale dataset of document page images annotated for layout 
 ## Notes
 
 This project is best positioned as a robustness-focused CV research notebook. The main value is in the experimentation pipeline and perturbation analysis rather than in shipping a packaged app.
+
+## Team
+
+This project was completed as a group project.
+
+- Abdullah Sipra
+- Saad Ahmad Khan
+- Ibrahim Ansari
+- Reha Yamin
+- Hiba Jamal
