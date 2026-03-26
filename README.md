@@ -4,6 +4,18 @@ This repository contains a computer vision research workflow focused on robust o
 
 The notebook trains a Detectron2-based Faster R-CNN model, evaluates performance on clean data, and then measures robustness under a wide range of visual distortions and perturbations.
 
+## Dataset
+
+This project uses the **PubLayNet** dataset for document layout analysis.
+
+PubLayNet is a large-scale dataset of document page images annotated for layout understanding.
+
+### Official Sources
+
+- Official repository: https://github.com/ibm-aur-nlp/PubLayNet
+- Paper: https://arxiv.org/abs/1908.07836
+- Kaggle mirror (community-hosted): https://www.kaggle.com/datasets/devashishprasad/documnet-layout-recognition-dataset-publaynet-t0
+
 ## Main Areas Covered
 
 - Environment and dependency setup
